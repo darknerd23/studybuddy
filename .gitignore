@@ -1,0 +1,26 @@
+# 依赖与构建产物
+node_modules/
+dist/
+dist-electron/
+out/
+release/
+
+# 本地自检截图（含个人学习数据，绝不入库）
+artifacts/
+
+# 本地数据库 / 日志 / 配置 / 备份
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.log
+.env
+.env.*
+logs/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.tsbuildinfo

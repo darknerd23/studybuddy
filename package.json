@@ -1,0 +1,54 @@
+{
+  "name": "studybuddy",
+  "productName": "StudyBuddy",
+  "version": "0.10.2",
+  "private": true,
+  "description": "全学段学习辅助 PC 应用：教材分析、智能生成教材、个性化出题、错题复习、作业分析与学习报告",
+  "main": "out/main/index.js",
+  "author": "StudyBuddy",
+  "license": "UNLICENSED",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "start": "electron-vite preview",
+    "typecheck": "tsc --noEmit -p tsconfig.node.json && tsc --noEmit -p tsconfig.web.json",
+    "test": "vitest run --config vitest.config.ts",
+    "smoke": "electron-vite build && node scripts/smoke.mjs",
+    "verify": "npm run typecheck && npm run test",
+    "pack:dir": "electron-vite build && electron-builder --dir --win --x64",
+    "dist": "electron-vite build && electron-builder --win --x64",
+    "e2e": "electron-vite build && node scripts/smoke.mjs"
+  },
+  "devDependencies": {
+    "@types/adm-zip": "^0.5.8",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
+    "electron-vite": "^6.0.0",
+    "playwright": "^1.66.1",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@sinclair/typebox": "^0.34.52",
+    "@tesseract.js-data/chi_sim": "^1.0.0",
+    "@tesseract.js-data/eng": "^1.0.0",
+    "adm-zip": "^0.6.1",
+    "ajv": "^8.20.0",
+    "fast-xml-parser": "^5.12.2",
+    "framer-motion": "^15.0.3",
+    "mammoth": "^1.13.1",
+    "pdfjs-dist": "^6.5.438",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8",
+    "tesseract.js": "^7.0.0",
+    "ts-fsrs": "^6.0.1",
+    "zustand": "^5.1.1"
+  }
+}
+

@@ -1,0 +1,46 @@
+:root {
+  /* 字体 */
+  --font-base: "Microsoft YaHei UI", "Microsoft YaHei", "PingFang SC", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "Cascadia Mono", Consolas, "Courier New", monospace;
+
+  /* 色彩：清爽、明快、适合小学阶段 */
+  --c-bg: #eef6ff;
+  --c-bg-grad: linear-gradient(160deg, #e9f4ff 0%, #f7fbff 46%, #fff6e8 100%);
+  --c-ink: #1f2d52;
+  --c-ink-soft: #566688;
+  --c-ink-faint: #8b98b5;
+  --c-card: #ffffff;
+  --c-line: #dce8fb;
+  --c-line-strong: #c3d7f6;
+
+  --c-primary: #3d8bfd;
+  --c-primary-deep: #1f66d6;
+  --c-primary-soft: #e6f0ff;
+  --c-sun: #ffb224;
+  --c-sun-deep: #d88900;
+  --c-sun-soft: #fff4dc;
+  --c-mint: #21c58c;
+  --c-mint-deep: #0f9a6a;
+  --c-mint-soft: #e2f9f0;
+  --c-coral: #ff6b6b;
+  --c-coral-deep: #d94545;
+  --c-coral-soft: #ffe9e9;
+  --c-lilac: #8b7cf6;
+  --c-lilac-deep: #6657dd;
+  --c-lilac-soft: #efecff;
+
+  /* 圆角与阴影 */
+  --radius-xl: 32px;
+  --radius-lg: 24px;
+  --radius-md: 16px;
+  --radius-sm: 10px;
+  --radius-pill: 999px;
+  --shadow-card: 0 10px 30px rgba(42, 88, 170, 0.1), 0 2px 6px rgba(42, 88, 170, 0.06);
+  --shadow-pop: 0 18px 50px rgba(30, 70, 150, 0.22);
+
+  /* 尺寸 */
+  --child-btn-h: 72px;
+  --parent-btn-h: 40px;
+  --page-max: 1180px;
+  --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
