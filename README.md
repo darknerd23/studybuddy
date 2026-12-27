@@ -30,7 +30,7 @@ Windows 桌面应用，Electron + React + SQLite，**全部数据存在本机**�
 
 ## 安装使用
 
-1. 从 [Releases](https://github.com/) 下载 `StudyBuddy-x.y.z-x64-setup.exe` 安装，或下载 `portable-x64.zip` 解压即用
+1. 从 [Releases](https://github.com/darknerd23/studybuddy/releases/latest) 下载 `StudyBuddy-x.y.z-x64-setup.exe` 安装，或下载 `portable-x64.zip` 解压即用
 2. 首次启动设置管理密码
 3. 管理中心 → 模型配置：填自己的大模型 API Key（DeepSeek / 通义 / 豆包等 OpenAI 兼容接口，或本地 Ollama）
 4. 教材库导入课本，或让 AI 生成教材；到题目审核一键出题；回学习端开始学
